@@ -1,0 +1,76 @@
+.timelineContainer {
+  width: 100%;
+  padding: 1.5rem 0;
+  overflow-x: auto;
+}
+
+.timeline {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  min-width: 600px; /* Ensure it doesn't squish too much */
+}
+
+.step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  flex: 1;
+}
+
+.iconContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 100%;
+  margin-bottom: 0.75rem;
+}
+
+.iconCompleted {
+  color: var(--primary-color);
+  z-index: 2;
+  background: var(--bg-surface-glass);
+  border-radius: 50%;
+}
+
+.iconCurrent {
+  color: var(--warning);
+  z-index: 2;
+  background: var(--bg-surface-glass);
+  border-radius: 50%;
+}
+
+.iconPending {
+  color: var(--text-muted);
+  z-index: 2;
+  background: var(--bg-surface-glass);
+  border-radius: 50%;
+}
+
+.line {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 2px;
+  background-color: var(--border-color);
+  z-index: 1;
+}
+
+.lineCompleted {
+  background-color: var(--primary-color);
+}
+
+.label {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  text-align: center;
+  font-weight: 500;
+}
+
+.labelCurrent {
+  color: var(--text-main);
+  font-weight: 600;
+}

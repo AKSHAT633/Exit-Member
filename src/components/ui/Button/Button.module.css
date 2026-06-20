@@ -1,0 +1,77 @@
+/* src/components/ui/Button/Button.module.css */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.6rem 1.3rem;
+  font-family: 'Nunito Sans', system-ui, sans-serif;
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    box-shadow var(--transition-fast),
+    transform var(--transition-fast),
+    opacity var(--transition-fast);
+  outline: none;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.btn:focus-visible {
+  box-shadow: 0 0 0 2px var(--bg-main), 0 0 0 4px var(--info-light);
+}
+
+.btn:active:not(:disabled) {
+  transform: translateY(1px) scale(0.98);
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ── Primary: Forest Green ── */
+.primary {
+  background-color: var(--primary-color);
+  color: #FFFFFF;
+  border-color: transparent;
+  box-shadow: 0 2px 4px rgba(94, 99, 55, 0.15);
+}
+.primary:hover:not(:disabled) {
+  background-color: var(--primary-hover);
+  box-shadow: 0 4px 8px rgba(94, 99, 55, 0.25);
+  transform: translateY(-1px);
+}
+
+/* ── Secondary: Ghost/Outlined ── */
+.secondary {
+  background-color: transparent;
+  border-color: var(--border-color);
+  color: var(--text-main);
+}
+.secondary:hover:not(:disabled) {
+  background-color: var(--bg-main);
+  border-color: var(--border-color-hover);
+}
+
+/* ── Danger: Deep Maroon ── */
+.danger {
+  background-color: var(--danger-color);
+  color: #FFFFFF;
+  border-color: transparent;
+  box-shadow: 0 2px 4px rgba(163, 36, 60, 0.15);
+}
+.danger:hover:not(:disabled) {
+  background-color: var(--danger-hover);
+  box-shadow: 0 4px 8px rgba(163, 36, 60, 0.25);
+  transform: translateY(-1px);
+}
+
+/* ── Full Width ── */
+.fullWidth { width: 100%; }
