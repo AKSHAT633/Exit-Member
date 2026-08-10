@@ -7,12 +7,12 @@ echo   PAKKA Employee Exit Management System
 echo ============================================
 echo.
 echo [1/2] Starting Backend Server (Port 5000)...
-start "PAKKA Backend - Port 5000" cmd /k "cd /d "%~dp0server" && npm run dev"
+start "PAKKA Backend - Port 5000" cmd /k "cd /d "%~dp0backend" && npm run dev"
 
 timeout /t 4 /nobreak > nul
 
 echo [2/2] Starting Frontend Server (Port 5173)...
-start "PAKKA Frontend - Port 5173" cmd /k "cd /d "%~dp0" && npm run dev"
+start "PAKKA Frontend - Port 5173" cmd /k "cd /d "%~dp0frontend" && npm run dev"
 
 timeout /t 6 /nobreak > nul
 

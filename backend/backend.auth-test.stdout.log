@@ -1,0 +1,18 @@
+SERVER FILE LOADED
+◇ injected env (0) from .env // tip: ⌘ override existing { override: true }
+LOADING AUTH ROUTES...
+AUTH ROUTES LOADED
+[
+  '/register',
+  '/login',
+  '/profile',
+  '/users',
+  '/team-members',
+  '/same-sangh-members',
+  '/test123'
+]
+🚀 Server running on port 5000
+✅ MySQL Connected & App Tables Synced!
+   Login credentials are read from tbl_employee (SQL dump).
+🔥 getSameSanghMembers HIT
+🔥 getSameSanghMembers HIT

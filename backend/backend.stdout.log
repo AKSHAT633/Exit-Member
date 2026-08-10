@@ -1,0 +1,255 @@
+
+> server@1.0.0 dev
+> nodemon server.js
+
+[33m[nodemon] 3.1.14[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: js,mjs,cjs,json[39m
+[32m[nodemon] starting `node server.js`[39m
+SERVER FILE LOADED
+◇ injected env (0) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+LOADING AUTH ROUTES...
+AUTH ROUTES LOADED
+[
+  '/register',
+  '/login',
+  '/profile',
+  '/users',
+  '/team-members',
+  '/same-sangh-members',
+  '/test123'
+]
+🚀 Server running on port 5000
+✅ MySQL Connected & App Tables Synced!
+   Login credentials are read from tbl_employee (SQL dump).
+🔥 getSameSanghMembers HIT
+🔥 getSameSanghMembers HIT
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+SERVER FILE LOADED
+[32m[nodemon] restarting due to changes...[39m
+◇ injected env (0) from .env // tip: ◈ encrypted .env [www.dotenvx.com]
+[32m[nodemon] starting `node server.js`[39m
+SERVER FILE LOADED
+◇ injected env (0) from .env // tip: ◈ secrets for agents [www.dotenvx.com]
+LOADING AUTH ROUTES...
+AUTH ROUTES LOADED
+[
+  '/register',
+  '/login',
+  '/profile',
+  '/users',
+  '/team-members',
+  '/same-sangh-members',
+  '/test123'
+]
+🚀 Server running on port 5000
+✅ MySQL Connected & App Tables Synced!
+   Login credentials are read from tbl_employee (SQL dump).
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+SERVER FILE LOADED
+◇ injected env (0) from .env // tip: ⌘ override existing { override: true }
+LOADING AUTH ROUTES...
+AUTH ROUTES LOADED
+[
+  '/register',
+  '/login',
+  '/profile',
+  '/users',
+  '/team-members',
+  '/same-sangh-members',
+  '/test123'
+]
+🚀 Server running on port 5000
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+SERVER FILE LOADED
+◇ injected env (0) from .env // tip: ⌘ suppress logs { quiet: true }
+LOADING AUTH ROUTES...
+AUTH ROUTES LOADED
+[
+  '/register',
+  '/login',
+  '/profile',
+  '/users',
+  '/team-members',
+  '/same-sangh-members',
+  '/test123'
+]
+🚀 Server running on port 5000
+✅ MySQL Connected & App Tables Synced!
+   Login credentials are read from tbl_employee (SQL dump).
+🔥 getSameSanghMembers HIT
+🔥 getSameSanghMembers HIT
+🔥 getSameSanghMembers HIT
+🔥 getSameSanghMembers HIT
+🔥 getSameSanghMembers HIT
+🔥 getSameSanghMembers HIT
+🔥 getSameSanghMembers HIT
+🔥 getSameSanghMembers HIT
+🔥 getSameSanghMembers HIT
+🔥 getSameSanghMembers HIT
+🔥 getSameSanghMembers HIT
+🔥 getSameSanghMembers HIT
+🔥 getSameSanghMembers HIT
+🔥 getSameSanghMembers HIT
+🔥 getSameSanghMembers HIT
+🔥 getSameSanghMembers HIT
+🔥 getSameSanghMembers HIT
+🔥 getSameSanghMembers HIT
+🔥 getSameSanghMembers HIT
+🔥 getSameSanghMembers HIT
+🔥 getSameSanghMembers HIT
+🔥 getSameSanghMembers HIT
+🔥 getSameSanghMembers HIT
+🔥 getSameSanghMembers HIT
+🔥 getSameSanghMembers HIT
+🔥 getSameSanghMembers HIT
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+SERVER FILE LOADED
+◇ injected env (0) from .env // tip: ⌘ custom filepath { path: '/custom/path/.env' }
+LOADING AUTH ROUTES...
+AUTH ROUTES LOADED
+[
+  '/register',
+  '/login',
+  '/profile',
+  '/users',
+  '/team-members',
+  '/same-sangh-members',
+  '/test123'
+]
+🚀 Server running on port 5000
+✅ MySQL Connected & App Tables Synced!
+   Login credentials are read from tbl_employee (SQL dump).
+🔥 getSameSanghMembers HIT
+🔥 getSameSanghMembers HIT
+🔥 getSameSanghMembers HIT
+🔥 getSameSanghMembers HIT
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[EMAIL INITIATED]
+  To      : heena@pakka.com
+  Subject : ⚠️ Your Resignation Has Been Revoked by Your Leader
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ Email dispatched!
+👉 View: https://ethereal.email/message/ajPEt6tu2Pi787gUajPEvOh.E5oJIMmRAAAAAd-7n.Gb2Remq-JTtOcQTnA
+🔥 getSameSanghMembers HIT
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[EMAIL INITIATED]
+  To      : ujjwal.agarwal@pakka.com
+  Subject : Heena Kumari Accepted the Revocation
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔥 getSameSanghMembers HIT
+✅ Email dispatched!
+👉 View: https://ethereal.email/message/ajPEt6tu2Pi787gUajPGDOh.E5oJINQKAAAAAsRZcmXyl86TDMAeT4lqLtE
+🔥 getSameSanghMembers HIT
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[EMAIL INITIATED]
+  To      : ujjwal.agarwal@pakka.com
+  Subject : New Resignation Request Submitted
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔥 getSameSanghMembers HIT
+✅ Email dispatched!
+👉 View: https://ethereal.email/message/ajPEt6tu2Pi787gUajPGhkaRd.PI-nIWAAAAA3-amhctGX82bK.UlH14EeY
+🔥 getSameSanghMembers HIT
+🔥 getSameSanghMembers HIT
+🔥 getSameSanghMembers HIT
+🔥 getSameSanghMembers HIT
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[EMAIL INITIATED]
+  To      : heena@pakka.com
+  Subject : ⚠️ Your Resignation Has Been Revoked by Your Leader
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ Email dispatched!
+👉 View: https://ethereal.email/message/ajPEt6tu2Pi787gUajPTCuh.E5oJIRwXAAAABMFfUFyPKvdtjCJpchcMlxg
+🔥 getSameSanghMembers HIT
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[EMAIL INITIATED]
+  To      : ujjwal.agarwal@pakka.com
+  Subject : Heena Kumari Accepted the Revocation
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔥 getSameSanghMembers HIT
+✅ Email dispatched!
+👉 View: https://ethereal.email/message/ajPEt6tu2Pi787gUajPTMvsdSb1TrJe7AAAABW1rhgVOc.MWrKTcKeUbqZQ
+🔥 getSameSanghMembers HIT
+🔥 getSameSanghMembers HIT
+🔥 getSameSanghMembers HIT
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[EMAIL INITIATED]
+  To      : ujjwal.agarwal@pakka.com
+  Subject : New Resignation Request Submitted
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔥 getSameSanghMembers HIT
+✅ Email dispatched!
+👉 View: https://ethereal.email/message/ajPEt6tu2Pi787gUajPT5UaRd.PI-sBtAAAABhnp5nMD8g-02gWKyBnVJmE
+🔥 getSameSanghMembers HIT
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[EMAIL INITIATED]
+  To      : heena@pakka.com
+  Subject : ⚠️ Your Resignation Has Been Revoked by Your Leader
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ Email dispatched!
+👉 View: https://ethereal.email/message/ajPEt6tu2Pi787gUajPUffsdSb1TrJ9zAAAABy.g-3mS6BGdk93S5Md1IAw
+🔥 getSameSanghMembers HIT
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[EMAIL INITIATED]
+  To      : ujjwal.agarwal@pakka.com
+  Subject : Heena Kumari Accepted the Revocation
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔥 getSameSanghMembers HIT
+✅ Email dispatched!
+👉 View: https://ethereal.email/message/ajPEt6tu2Pi787gUajPUm0aRd.PI-sRFAAAACHMOnug4vhOdoehK-UjhuOc
+🔥 getSameSanghMembers HIT
+🔥 getSameSanghMembers HIT
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[EMAIL INITIATED]
+  To      : ujjwal.agarwal@pakka.com
+  Subject : New Resignation Request Submitted
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔥 getSameSanghMembers HIT
+✅ Email dispatched!
+👉 View: https://ethereal.email/message/ajPEt6tu2Pi787gUajS-jvsdSb1TsaiKAAAACYClUlMPUdugzGDeXgwQrQs
+🔥 getSameSanghMembers HIT
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[EMAIL INITIATED]
+  To      : heena@pakka.com
+  Subject : ⚠️ Your Resignation Has Been Revoked by Your Leader
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ Email dispatched!
+👉 View: https://ethereal.email/message/ajPEt6tu2Pi787gUajS.fYtyfEwQSHdaAAAACih88Yxayg9IBNAWKrcf5W0
+🔥 getSameSanghMembers HIT
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[EMAIL INITIATED]
+  To      : ujjwal.agarwal@pakka.com
+  Subject : Heena Kumari Accepted the Revocation
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔥 getSameSanghMembers HIT
+✅ Email dispatched!
+👉 View: https://ethereal.email/message/ajPEt6tu2Pi787gUajTAOfsdSb1TsbuVAAAACzTprnx4yD4v5kMMtzgH.7o
