@@ -22,7 +22,6 @@ connectDB().then(() => {
   console.log('   Login credentials are read from tbl_employees collection.');
 }).catch(err => {
   console.error('❌ MongoDB connection failed:', err.message);
-  process.exit(1);
 });
 
 // ── Express App ────────────────────────────────────────────────────────────────
